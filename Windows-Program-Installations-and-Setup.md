@@ -11,6 +11,8 @@
 6. Enable WSL Functionality through Docker Desktop
 
 
+***
+
 ## GitHub Setup
 * Sign up for a GitHub account.
 
@@ -118,5 +120,8 @@ Ubuntu should now be fully setup for your use.
 * Open Docker Desktop. Click the gear icon near the top right corner. Then click the “General” tab and ensure the “Use the WSL 2 based engine” box is checked. 
 * Now, click the “Resources” tab. Then WSL integration, click the slider next to Ubuntu, and then click Apply & Restart.
      * If Ubuntu doesn’t show up, click the “Refresh” button under #3
+
+
+***
 
 ### [Continue to the Cloning the GitHub Repo to Your Computer Section](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
