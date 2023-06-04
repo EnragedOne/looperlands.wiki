@@ -14,7 +14,7 @@
 
 1. [Setup Prerequisites](https://github.com/balkshamster/looperlands/wiki/Setup-Prerequisites)
 
-2. [Windows Program Installation and Setup](https://github.com/balkshamster/looperlands/wiki/Windows-Program-Installations-and-Setup)
+2. [Windows Programs Installation and Setup](https://github.com/balkshamster/looperlands/wiki/Windows-Programs-Installations-and-Setup)
 
 3. [Cloning the GitHub Repo to Your Computer](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
 
