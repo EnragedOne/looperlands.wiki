@@ -3,6 +3,7 @@
 
 ***
 
+## Requesting the LooperLands Team to Add an Avatar Sprite for You
 
 
 ## Start Here - Configuring a Local Instance of LooperLands for Testing!
@@ -22,4 +23,5 @@
 * [Setup Troubleshooting & Help](https://github.com/balkshamster/looperlands/wiki/Setup-Troubleshooting-&-Help)
 
 ## Once Setup is Complete
-[Adding a LooperLands Custom Avatar](https://github.com/balkshamster/looperlands/wiki/Adding-a-LooperLands-Custom-Avatar)
+
+[Adding a LooperLands Custom Avatar Yourself](https://github.com/balkshamster/looperlands/wiki/Adding-a-LooperLands-Custom-Avatar)
