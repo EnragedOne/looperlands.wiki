@@ -25,4 +25,4 @@
 * Create and Configure SSH Keys between Ubuntu and GitHub
 * Clone the GitHub Repo
 
-### Continue onto the Windows Program Installations and Setup Section
+### [Continue to the Windows Program Installation and Setup Section](https://github.com/balkshamster/looperlands/wiki/Windows-Program-Installations-and-Setup)
