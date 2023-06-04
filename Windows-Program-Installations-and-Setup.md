@@ -10,4 +10,4 @@
 
 ## Enable WSL Functionality Through Docker
 
-### Continue to the Cloning the GitHub Repo to Your Computer Section
+### [Continue to the Cloning the GitHub Repo to Your Computer Section](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
