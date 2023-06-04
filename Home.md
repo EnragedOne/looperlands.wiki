@@ -3,7 +3,7 @@
 
 ***
 
-## [Follow These Steps to Have the LooperLands Team Add Spritesheets for You](https://github.com/balkshamster/looperlands/wiki/Steps-to-Have-the-LooperLands-Team-Add-a-Spritesheet-for-an-NFT)
+[Follow These Steps to Have the LooperLands Team Add Spritesheets for You](https://github.com/balkshamster/looperlands/wiki/Steps-to-Have-the-LooperLands-Team-Add-a-Spritesheet-for-an-NFT)
 
 
 ***
