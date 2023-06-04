@@ -15,9 +15,7 @@
 
 3. [Cloning the GitHub Repo to Your Computer](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
 
-4. 
-
-5. 
+4. [Building a Local LooperLands Environment and Start a Session](https://github.com/balkshamster/looperlands/wiki/Building-a-Local-LooperLands-Environment-and-Start-a-Session)
 
 * [Reconnecting to the LooperLands Local Test Environment](https://github.com/balkshamster/looperlands/wiki/Reconnecting-to-the-LooperLands-Local-Test-Environment)
 
