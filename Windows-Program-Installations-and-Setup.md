@@ -1,3 +1,16 @@
+## [Please review the Setup Prerequisites prior to beginning this setup.](https://github.com/balkshamster/looperlands/wiki/Setup-Prerequisites)
+
+***
+
+## Each of the sections below need completed in the following order.
+1. GitHub Setup
+2. WSL Installation
+3. VS Code Install and Setup
+4. Docker Desktop Install and Setup
+5. Ubuntu Linux Install and Setup
+6. Enable WSL Functionality through Docker Desktop
+
+
 ## GitHub Setup
 * Sign up for a GitHub account.
 
