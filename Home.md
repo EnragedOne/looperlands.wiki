@@ -3,8 +3,10 @@
 
 ***
 
-## Requesting the LooperLands Team to Add an Avatar Sprite for You
+## [Follow These Steps to Have the LooperLands Team Add Spritesheets for You](https://github.com/balkshamster/looperlands/wiki/Steps-to-Have-the-LooperLands-Team-Add-a-Spritesheet-for-an-NFT)
 
+
+***
 
 ## Start Here - Configuring a Local Instance of LooperLands for Testing!
 
