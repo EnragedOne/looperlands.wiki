@@ -34,11 +34,11 @@
 * In the popup box asking if you want to allow the app to make changes, click "Yes".
 * Most likely, WSL is already installed on your machine by default, but just to make sure, in the blank CMD window type the following command and press enter.
 
-wsl --install
+> wsl --install
 
 * Type the following command to update WSL to the latest version.
 
-wsl --update
+> wsl --update
 
 * You will see "Installing: Windows Subsystem for Linux" in the black CMD window. A User Account Control (UAC) pop-up window should also appear.
      * On the UAC window, click "Yes" to allow this app to make changes.
@@ -100,17 +100,17 @@ _Note: This section will be performed through VS Code using WSL._
 * We will want to ensure that Ubuntu is fully updated before we start installing programs into it.
      * Type the following command:
 
-sudo apt-get update && sudo apt-get upgrade -y
+> sudo apt-get update && sudo apt-get upgrade -y
 
 * You will see a lot of text scroll across the CLI indicating that it is updating Ubuntu. If there are no errors at the end, you are good, and it should be asking for the next input.
 * Next, install JQ by typing the following command:
-sudo apt-get install jq
+> sudo apt-get install jq
       * At the prompt, type 'y' and press enter to start the installation.
 * The install should scroll across the screen and ask for the next command, link the update that occurred a minute ago did.
 * Install Python 2.7 using the following command. Then type "y" and press enter to install.
-sudo apt-get install python2
+> sudo apt-get install python2
 * Once complete, and if there are no errors, install node.js using the following command:
-sudo apt-get install -y nodejs
+> sudo apt-get install -y nodejs
 
 Ubuntu should now be fully setup for your use.
 
