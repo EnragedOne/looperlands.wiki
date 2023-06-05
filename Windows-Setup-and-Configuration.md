@@ -1,4 +1,4 @@
-## [Please review the Setup Prerequisites prior to beginning this setup.](https://github.com/balkshamster/looperlands/wiki/Setup-Prerequisites)
+## [Please review the prerequisites for setup prior to beginning this.](https://github.com/balkshamster/looperlands/wiki/Prerequisites-for-Setup)
 
 ***
 
@@ -126,4 +126,4 @@ Ubuntu should now be fully setup for your use.
 
 ***
 
-### [Continue to the Cloning the GitHub Repo to Your Computer Section](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
+### [Continue to Cloning the GitHub Repo to Your Computer](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
