@@ -95,7 +95,7 @@ _Note: This section will be performed through VS Code using WSL._
      * If it doesn't ask you to setup a username and password follow these steps. (Link not setup yet)
 * After installation, it will take you to the command line interface (CLI) for WSL.
 
-**_WARNING:_**_There is no graphical user interface for these next steps. Ensure all commands are entered correctly as displayed. Commands are case sensitive and copying and pasting may add extra characters, such as a space, be sure to delete them. It may periodically ask you for the password you setup earlier but will store it for a short time after entering it._
+**_WARNING:_**_There is no graphical user interface for these next steps as you are working directly within the Ubuntu Linux terminal. Ensure all commands are entered correctly as displayed. Commands are case sensitive and copying and pasting may add extra characters, such as a space, be sure to delete them. It may periodically ask you for the password you setup earlier but will store it for a short time after entering it._
 
 * We will want to ensure that Ubuntu is fully updated before we start installing programs into it.
      * Type the following command:
