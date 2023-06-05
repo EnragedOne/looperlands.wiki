@@ -20,7 +20,10 @@
 
 4. [Building a Local LooperLands Environment and Start a Session](https://github.com/balkshamster/looperlands/wiki/Building-a-Local-LooperLands-Environment-and-Start-a-Session)
 
-## [Reconnecting to the LooperLands Local Test Environment](https://github.com/balkshamster/looperlands/wiki/Reconnecting-to-the-LooperLands-Local-Test-Environment)
+***
+
+
+## [Reconnecting to the LooperLands Local Test Environment After Having Completed the Setup](https://github.com/balkshamster/looperlands/wiki/Reconnecting-to-the-LooperLands-Local-Test-Environment)
 
 ## [Setup Troubleshooting & Help](https://github.com/balkshamster/looperlands/wiki/Setup-Troubleshooting-&-Help)
 
