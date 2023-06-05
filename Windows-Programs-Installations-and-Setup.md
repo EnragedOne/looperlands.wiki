@@ -80,7 +80,9 @@
      * Click "Accept" when you are ready to accept the terms.
 * Once complete, Docker will start but may ask some additional information that you can choose to fill out or just skip to continue.
 * It may take a few minutes for Docker to load and during this time, will display "Starting the Docker Engine..." on the window.
-* When it's successful and loaded, you should see the following home screen.
+* When it's successful and loaded, you should see the home screen.
+
+_Note: Docker Desktop will configure itself to start automatically whenever Windows starts. You can turn this off by opening the Task Manager (CTRL ALT DELETE), then click the "Startup" tab, and then disabling the program from running at startup. You will need to manually start it each time you connect to the local environment._
 
 ## Ubuntu Linux Install & Configuration (Through WSL)
 _Note: This section will be performed through VS Code using WSL._
