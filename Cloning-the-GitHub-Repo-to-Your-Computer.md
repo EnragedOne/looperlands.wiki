@@ -46,8 +46,42 @@ On the left side of the screen, select "SSH and GPG keys" and then near the uppe
 
 ## Clone the GitHub Repo to Your Computer using VS Code
 
-## 
+* After setting up your secure connection to GitHub through SSH, you are able to clone the LooperLands repo to your computer using WSL/Ubuntu. 
 
+* First, double-check that the GitHub URL to the LoopQuest repo is the same as what is listed below:
+> https://github.com/balkshamster/looperlands.git
+
+* You can do this by clicking "looperlands" next to balkshamster in the top-left corner of the screen. Then make sure you're in your test branch that you created earlier, this should be in a drop-down menu, just below the "balkshamster/looperlands" link you just clicked. Next, click the green "Code" button, then make sure you're in the "Local" tab just below that, click "HTTPS".
+
+* Verify the URL matches the one above and the one listed in the next command.
+
+* Within Ubuntu in VS Code, type the following command and press enter:
+> git clone https://github.com/balkshamster/looperlands.git
+
+* You should see a message appear in the Ubuntu terminal stating that it's "cloning into 'looperlands'... and a pop-up message should appear to allow the extension to sign in. Click "Allow" on this message.
+
+* You may also get another pop-up within VS Code asking you to Authorize GitHub for VS Code. Select "Authorize" here.
+
+* VS Code will redirect you to GitHub which may request you sign in again, after signing in, you will see a message pop-up asking you to "Always allow https://vscode.dev to open vscode links". Check the checkbox next to that, then select "Open Link".
+
+* Back in VS Code, you should see another pop-up asking you to "Allow an extension to open this URI?" for GitHub Authentication. Check the "Don't ask again for this extension box and click "Open".
+
+* After this is complete, you should see Ubuntu close the LooperLands repo files.
+
+* You should see it copied a folder named "looperlands" by typing the following command (lower-case LS).
+> ls
+
+* Next, you can change into the looperlands directory and view the contents of the folder to ensure that they match up with the files you see on GitHub. To do this, type the following two commands:
+> cd looperlands/
+
+> ls
+
+* Next, click the "Explorer" box near the top-left corner of VS Code. Then click the blue "Open Folder" button that appears near it, "looperlands" from the drop-down/menu in the middle of VS Code, and then the blue "OK" button.
+     * Explorer should be an icon that looks like two papers stacked on top of one another. You can mouse over the icons to see what they are called.
+
+* In the window that pops up, click the checkbox next to "Trust the authors..." and then select the "Yes, I trust the authors" button.
+
+* The files should now show on the left-side of the screen under "Explorer". As with the "ls" command entered earlier, these files will match up with the files on GitHub but VS Code will allow for easier viewing and editing of the code.
 
 ***
 
