@@ -25,7 +25,7 @@
 
 > ssh-add ~/.ssh/id_ed25519
 
-* Next, type the following command to display your public key. Your username should be in place of <your_username>. This is the username you setup for Ubuntu during the installation and should be displayed at the start of each line.
+* Next, type the following command to display your public key. Your username should be in place of <your_username> (EXCLUDE the <> characters from your command below). This is the username you setup for Ubuntu during the installation and should be displayed at the start of each line.
      * If your name says "root" instead of something else, your username wasn't configured. See (link not setup yet) to fix this.
 
 > cat /home/<your_username>/.ssh/id_ed25519.pub
