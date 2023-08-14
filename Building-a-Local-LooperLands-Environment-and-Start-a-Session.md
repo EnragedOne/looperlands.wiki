@@ -15,7 +15,7 @@ Then, you will start a session which will URL for you to access the LooperLands 
 
 * Now, in the Ubuntu terminal within VS Code, type the following command. Make sure to replace the `<api-key-here>` portion with the key provided to you by the LooperLands team. _Please Note: This entire command goes on one line._
 > LOOPWORMS_API_KEY=`<api-key-here>`
-LOOPWORMS_LOOPERLANDS_BASE_URL=htps://loopworms.io/DEV/LooperLands ./run-local.sh
+LOOPWORMS_LOOPERLANDS_BASE_URL=https://loopworms.io/DEV/LooperLands ./run-local.sh
 
 * After entering the command, if it was typed correctly, it should begin building the environment and installing all of the necessary dependencies. This part may take around 10 minutes or so, depending on the speed of your computer. Subsequent builds will happen much faster.
      * A lot of blue text should be scrolling across your screen. 
