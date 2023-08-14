@@ -13,6 +13,11 @@ Then, you will start a session which will URL for you to access the LooperLands 
 
 * First, make sure you're working in the test branch you created earlier. Near the bottom-left corner, click the "branch" icon next to the blue "WSL: Ubuntu" button, it may say "Main" to start, until you change it to the branch you created.
 
+* Next run the following command to install `jq`
+```bash
+sudo apt-get install jq
+```
+
 * Now, in the Ubuntu terminal within VS Code, type the following command. Make sure to replace the `<api-key-here>` portion with the key provided to you by the LooperLands team. _Please Note: This entire command goes on one line._
 > LOOPWORMS_API_KEY=`<api-key-here>`
 LOOPWORMS_LOOPERLANDS_BASE_URL=https://loopworms.io/DEV/LooperLands ./run-local.sh
