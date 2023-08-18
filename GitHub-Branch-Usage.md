@@ -40,7 +40,13 @@ you to open a pull request.
 
 Pull requests are required to merge into main. They must be approved by BalksHamster or Smileyphase.
 
-Click the link highlighted in Red to make a pull request. This [link](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) shows how it is possible to create Pull Requests if you forget to click the above link and open a pull request.
+Click the link highlighted in Red to make a pull request. 
+
+On the next page click "Create pull request".
+
+BalksHamster usually merges pull request every day.
+
+Note, you could use the Github.com platform to create a pull request after pushing as well. This [link](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) shows how.
 
 ### 4) Go to step 1
 After you've merged your branch, you can go back to step one to make a new branch for your newest changes.
