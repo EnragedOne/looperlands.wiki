@@ -43,6 +43,7 @@ Pull requests are required to merge into main. They must be approved by BalksHam
 Click the link highlighted in Red to make a pull request. 
 
 On the next page click "Create pull request".
+![image](https://github.com/looperlands/looperlands/assets/128100383/4a971ffd-c684-4ee8-b931-7054ed5c18f1)
 
 BalksHamster usually merges pull request every day.
 
