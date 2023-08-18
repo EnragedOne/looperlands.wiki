@@ -1,7 +1,7 @@
 Looperlands (LL) uses Git as its versioning control system and GitHub as its git repository host.
 
 All contributors are expected to create a branch from main and frequently merge their branch into main when they have
-main substantial changes. It is far better to merge once a day or week than once a month because your branch will get out of 
+made substantial changes. It is far better to merge once a day than once a month because your branch will get out of 
 sync with main and merge conflicts will arise. 
 
 ### 1) Creating a Branch
