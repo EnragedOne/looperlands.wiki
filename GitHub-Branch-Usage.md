@@ -17,7 +17,7 @@ git checkout -b mapId_map_8_18_2023
 ```
 
 ### 2) Pushing to a Branch
-The following command should only be run once per development environment.
+The following command should only be run once per development environment (like a computer).
 ```bash
 git config --global push.default current
 ```
