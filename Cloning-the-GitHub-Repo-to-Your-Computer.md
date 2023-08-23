@@ -49,14 +49,14 @@ On the left side of the screen, select "SSH and GPG keys" and then near the uppe
 * After setting up your secure connection to GitHub through SSH, you are able to clone the LooperLands repo to your computer using WSL/Ubuntu. 
 
 * First, double-check that the GitHub URL to the LoopQuest repo is the same as what is listed below:
-> https://github.com/balkshamster/looperlands.git
+> https://github.com/looperlands/looperlands.git
 
 * You can do this by clicking "looperlands" next to balkshamster in the top-left corner of the screen. Then make sure you're in your test branch that you created earlier, this should be in a drop-down menu, just below the "balkshamster/looperlands" link you just clicked. Next, click the green "Code" button, then make sure you're in the "Local" tab just below that, click "HTTPS".
 
 * Verify the URL matches the one above and the one listed in the next command.
 
 * Within Ubuntu in VS Code, type the following command and press enter:
-> git clone https://github.com/balkshamster/looperlands.git
+> git clone https://github.com/looperlands/looperlands.git
 
 * You should see a message appear in the Ubuntu terminal stating that it's "cloning into 'looperlands'... and a pop-up message should appear to allow the extension to sign in. Click "Allow" on this message.
 
