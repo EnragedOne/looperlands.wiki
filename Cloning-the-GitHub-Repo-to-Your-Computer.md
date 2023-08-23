@@ -1,4 +1,4 @@
-## [In order to perform this section, the Windows Programs Installation and Setup should be completed.](https://github.com/balkshamster/looperlands/wiki/Windows-Program-Installations-and-Setup) 
+## [In order to perform this section, the Windows Programs Installation and Setup should be completed.](https://github.com/looperlands/looperlands/wiki/Windows-Setup-and-Configuration) 
 
 ***
 
