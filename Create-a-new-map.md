@@ -3,6 +3,9 @@
 3. Copy mobset_main.png to tilesheet_mapId.png where mapId is your mapId. The mobset should be under tools/maps/tmx where the main map one is.
 4. Modify server/config.json to include your mapId.
 5. Modify the .tmx file to include the reference to your mobset and tileset pngs.
+<img width="1148" alt="image" src="https://github.com/looperlands/looperlands/assets/128100383/62b83c0c-7a29-4b90-9695-aeea12ebfa1a">
+<img width="601" alt="image" src="https://github.com/looperlands/looperlands/assets/128100383/156f2744-aa7e-462f-a088-4f13e7437058">
+
 6. Push a PR with your changes. 
 
 Your .tmx and .pngs can be customized to what you need.
