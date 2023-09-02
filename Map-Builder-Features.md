@@ -6,7 +6,7 @@ To add 'entities', you can place tiles from the 'MOBS' tilesheet on the 'entitie
 Mobs can be weapons, items, npc's or enemies.
 
 ## Blocking layer
-Tiles placed on the blocking layer are used to...
+Tiles placed on the blocking layer are used to make normal tiles collidable, meaning the player can't walk on those tiles.
 
 ## Plateau layer
 Tiles placed on the plateau layer are used to...
