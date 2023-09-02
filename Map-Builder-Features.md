@@ -9,7 +9,7 @@ Mobs can be weapons, items, npc's or enemies.
 Tiles placed on the blocking layer are used to make normal tiles collidable, meaning the player can't walk on those tiles.
 
 ## Plateau layer
-Tiles placed on the plateau layer are used to...
+A player can only walk on tiles placed on the plateau if the player is on that plateau. A door can be used to teleport the player on a plateau.
 
 ***
 
