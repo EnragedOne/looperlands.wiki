@@ -62,7 +62,7 @@ The following custom properties are supported:
 
 
 ## Roaming
-Roaming Areas are areas where a predefined number of enemies of a certain type are spawned. The enemies in this area will be walking around in this area. (max. distance per move: 20 tiles). 
+Roaming Areas are areas where a predefined number of enemies of a certain type are spawned. The enemies in this area will be walking around in this area.
 The following (custom) properties are supported:
 
 * **Class** (*string*) - *The type of enemy to spawn*
@@ -96,6 +96,6 @@ This are areas where one player can attack other players in this area.
 ## Checkpoints
 Checkpoints are areas that are stored to the player's profile after entering the area. When a player revives, the player will revive at a random position within that area.
 The following properties are supported:
-* **Class** (*string*) - *When set to **'start'** The checkpoint is listed as starting point. Starting points are areas that are used when a player has no checkpoint saved yet.*
+* **Class** (*string*) - *When set to **'start'** the checkpoint is listed as starting point. Starting points are areas that are used when a player has no checkpoint saved yet.*
 
 
