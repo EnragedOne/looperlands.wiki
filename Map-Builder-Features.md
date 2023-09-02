@@ -1,1 +1,101 @@
-There are several features that the community has built out:
+# Tile layers
+Tile layers are used to build the map.
+
+## Entities layer
+To add 'entities', you can place tiles from the 'MOBS' tilesheet on the 'entities' layer. 
+Mobs can be weapons, items, npc's or enemies.
+
+## Blocking layer
+Tiles placed on the blocking layer are used to...
+
+## Plateau layer
+Tiles placed on the plateau layer are used to...
+
+***
+
+# Object layers
+
+To control the game-logic Looperlands reads the object-layers in TILED map Editor to convert the objects to in-game elements.
+The following 'special' object-layers are supported.
+
+<img width="314" alt="Screenshot 2023-09-02 at 23 34 24" src="https://github.com/looperlands/looperlands/assets/6985708/af81286e-cdcd-4f20-a425-9c85b7b76375">
+
+When drawing areas on the object-layers, make sure you align the x, y, width and height to the grid. 
+Use *View* / *Snapping* / *Snap to Grid* to force this.
+
+Custom properties are used to control the characteristics of an object/area.
+
+## Doors
+Doors allow the player to teleport to new locations on the map or to any other map.
+A door must be a size of 1x1 tile.
+Doors can also be used to keep the player out of an area by locking/unlocking the door for a player.
+The following (custom) properties are supported:
+
+* **Class** (*string*) - *When set to 'portal' a portal effect (bubble + sound) is played when entering the door*
+
+* **x** (*integer*), **y** (*integer*) - *Defines the coordinate the player is teleported to on the map.*
+
+* **o** (*string*, *optional*, *default*: '**d**') - Orientation - *The orientation the player faces after it went trough the door. Can be set to '**u**' (up), '**d**' (down), '**l**' (left), '**r**' (right).*
+
+* **cx** (*integer*, *optional*) & **cy** (*integer*, *optional*) - *When both properties are set, the camera moves to that x,y-coordinate (only on mobile, *screen width <= 1000px*). If no camera position is set, the camera will focus on the player.*
+
+* **map** (*string*, *optional*) - *When 'map' is defined, the player is teleported to the provided map-id. Only 'x' & 'y' properties are supported in combination with 'map'.*
+
+* **tid** (*string*, *optional*) - Trigger Id - *When a Trigger Id is set, the door is only unlocked when that specific trigger is activated. Prefix the Trigger Id with an [`!`] to unlock the door when the trigger is deactivated.*
+
+* **nft** (*string*, *optional*) - *An NFT Id, When set, only users that have the specific NFT in their walled are allowed to enter.*
+
+* **item** (*string*, *optional*) - *An Item Id. Only if the player has picked up the item, the player is allowed to enter. *
+
+
+## Triggers (Trigger areas)
+Triggers are area's that activate a trigger when one ore more players, enemies or npc's (characters) are standing in the area.
+When the area is empty, the trigger is deactivated. 
+Triggers can be used to open doors.
+The following custom properties are supported:
+
+* **trigger** (*string*) - *The trigger to activate/deactivate*
+
+* **delay** (*integer*, *optional*) - *An optional delay in ms for deactivating the trigger. The trigger is deactivated this amount of ms after the trigger area is cleared.*
+
+* **message** (*string*, *optional*) - *A message that is shown to the user when the trigger is activated.*
+
+
+## Roaming
+Roaming Areas are areas where a predefined number of enemies of a certain type are spawned. The enemies in this area will be walking around in this area. (max. distance per move: 20 tiles). 
+The following (custom) properties are supported:
+
+* **Class** (*string*) - *The type of enemy to spawn*
+* **nb** (*integer*) - *The number of enemies to spawn in the area*
+
+## Chest Areas
+Chest areas are areas that will spawn a chest after all enemies within that area are killed.
+The following properties are supported: 
+
+* **x** (*integer*), **y** (*integer*) - *The x,y-coordinates of the chest that appears.*
+
+* **items** (*string*, *seperated by [`,`]*) - *The items that can be inside the chest.*
+
+
+## Chests
+Objects in the chests layer must be a 1x1 tile (area). A chest will be spawned at that location
+The following properties are supported:
+
+* **items** (*string*, *seperated by [`,`]*) - *The items that can be inside the chest.*
+
+
+## Music 
+Music areas can be drawn in this object-layer to define which music should be playing when the players enters the area.
+The following custom properties are supported:
+
+* **id** (*string*) - *A music id that corresponds to an id defined in the `audio.js` file. An MP3 file with the same name should be placed in the `client/audio/music` folder.*
+
+## Player vs Player zones (pvpzones)
+This are areas where one player can attack other players in this area.
+
+## Checkpoints
+Checkpoints are areas that are stored to the player's profile after entering the area. When a player revives, the player will revive at a random position within that area.
+The following properties are supported:
+* **Class** (*string*) - *When set to **'start'** The checkpoint is listed as starting point. Starting points are areas that are used when a player has no checkpoint saved yet.*
+
+
