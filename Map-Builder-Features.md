@@ -43,9 +43,16 @@ The following (custom) properties are supported:
 
 * **tid** (*string*, *optional*) - Trigger Id - *When a Trigger Id is set, the door is only unlocked when that specific trigger is activated. Prefix the Trigger Id with an [`!`] to unlock the door when the trigger is deactivated.*
 
-* **nft** (*string*, *optional*) - *An NFT Id, When set, only users that have the specific NFT in their walled are allowed to enter.*
+* **nft** (*string*, *optional*) - *An NFT Id, When set, only players that have the specific NFT in their walled are allowed to enter.*
 
 * **item** (*string*, *optional*) - *An Item Id. Only if the player has picked up the item, the player is allowed to enter. *
+
+#### Door messages
+As a map-maker you can customise the messages that are displayed when a door is locked. The following custom properties control the displayed message when the player tries to enter a locked door.
+* **message** (*string*, *optional*) - *A general message that is shown when the door is locked and no specific message is set.*
+* **trigger_message** (*string*, *optional*) - *If trigger_message is set, that message will be displayed when a door was locked by a trigger.*
+* **nft_message** (*string*, *optional*) - *If nft_message is set, that message will be displayed when a door is locked by a missing NFT.*
+* **item_message** (*string*, *optional*) - *If item_message is iset, that message will appear when a door is locked by a missing Item.*
 
 
 ## Triggers (Trigger areas)
@@ -58,7 +65,7 @@ The following custom properties are supported:
 
 * **delay** (*integer*, *optional*) - *An optional delay in ms for deactivating the trigger. The trigger is deactivated this amount of ms after the trigger area is cleared.*
 
-* **message** (*string*, *optional*) - *A message that is shown to the user when the trigger is activated.*
+* **message** (*string*, *optional*) - *A message that is shown to the player when the trigger is activated.*
 
 
 ## Roaming
@@ -99,7 +106,7 @@ The following properties are supported:
 * **Class** (*string*) - *When set to **'start'** the checkpoint is listed as starting point. Starting points are areas that are used when a player has no checkpoint saved yet.*
 
 ## Quests
-Quests are based on events like killing a mob or picking up an item. For instance, the following quest requires the user to kill 100 rats:
+Quests are based on events like killing a mob or picking up an item. For instance, the following quest requires the player to kill 100 rats:
 ```
     {
         id: "KING_QUEST_1",
@@ -115,18 +122,18 @@ Quests are based on events like killing a mob or picking up an item. For instanc
 ```
 
 ### id - The unique ID of the quest
-### name - The name of the quest displayed to the user
-### startText - The text the NPC says when a user picks up the quest
-### endText - The text displayed to a user when a quest is completed. This is not implemented yet
+### name - The name of the quest displayed to the player
+### startText - The text the NPC says when a player picks up the quest
+### endText - The text displayed to a player when a quest is completed. This is not implemented yet
 ### eventType - The type of event the quest should check for. Currently, it is either `KILL_MOB` or `LOOT_ITEM`.
 ### npc - The NPC that gives the quest
 ### target - The entity that the quest is tracking
 ### amount - The amount of entity events.
-### level - The quest level to base the 5% exp reward on.
+### level - The quest level to base the **5%** exp reward on.
 ### requiredQuest - The required quest ID to pick this quest up.
 
 ### Defining a quest
-Each map can have its own .js file to define quests in code, although you can have one file for multiple maps. Just make sure to include it in quests.js. There is a comment that indicates where to add a new one.
+Each map can have its own `.js` file to define quests in code, although you can have one file for multiple maps. Just make sure to include it in `quests.js`. There is a comment that indicates where to add a new one.
 
 
 
