@@ -124,6 +124,7 @@ Quests are based on events like killing a mob or picking up an item. For instanc
 ### amount - The amount of entity events.
 ### level - The quest level to base the 5% exp reward on.
 
+Each map can have its own .js file to define quests in code. Just make sure to include it in quests.js. There is a comment that indicates where to add a new one.
 
 
 
