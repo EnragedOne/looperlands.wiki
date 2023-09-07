@@ -45,7 +45,9 @@ The following (custom) properties are supported:
 
 * **nft** (*string*, *optional*) - *An NFT Id, When set, only players that have the specific NFT in their walled are allowed to enter.*
 
-* **item** (*string*, *optional*) - *An Item Id. Only if the player has picked up the item, the player is allowed to enter. *
+* **item** (*string*, *optional*) - *An Item Id. Only if the player has picked up the item, the player is allowed to enter.*
+
+* **quest** (*string*, *optional*) - *A Quest Id. When this is set. A player can only enter the door after the quest is completed.*
 
 #### Door messages
 As a map-maker you can customise the messages that are displayed when a door is locked. The following custom properties control the displayed message when the player tries to enter a locked door.
@@ -53,7 +55,7 @@ As a map-maker you can customise the messages that are displayed when a door is 
 * **trigger_message** (*string*, *optional*) - *If trigger_message is set, that message will be displayed when a door was locked by a trigger.*
 * **nft_message** (*string*, *optional*) - *If nft_message is set, that message will be displayed when a door is locked by a missing NFT.*
 * **item_message** (*string*, *optional*) - *If item_message is iset, that message will appear when a door is locked by a missing Item.*
-
+* **quest_message** (*string*, *optional*) - *If quest_message is set, that message will appear when a door is locked because a quest is not finished yet.*
 
 ## Triggers (Trigger areas)
 Triggers are area's that activate a trigger when one ore more players, enemies or npc's (characters) are standing in the area.
@@ -117,7 +119,8 @@ Quests are based on events like killing a mob or picking up an item. For instanc
         npc: Types.Entities.KING,
         target: Types.Entities.RAT,
         amount: 100,
-        level: 1
+        level: 1,
+        medal: Types.Medals.RAT
     }
 ```
 
@@ -130,6 +133,7 @@ Quests are based on events like killing a mob or picking up an item. For instanc
 ### target - The entity that the quest is tracking
 ### amount - The amount of entity events.
 ### level - The quest level to base the **5%** exp reward on.
+### medal - The medal to show on the quest-log.
 ### requiredQuest - The required quest ID to pick this quest up.
 
 ### Defining a quest
