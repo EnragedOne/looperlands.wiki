@@ -126,8 +126,9 @@ Quests are based on events like killing a mob or picking up an item. For instanc
 
 ### id - The unique ID of the quest
 ### name - The name of the quest displayed to the player
-### startText - The text the NPC says when a player picks up the quest
+### startText - The text the NPC says when a player picks up the quest. This can also be an array of texts.
 ### endText - The text displayed to a player when a quest is completed. This is not implemented yet
+### questLogText (optional) - The text displayed to a player in the quest-log screen. If not defined, startText is used.
 ### eventType - The type of event the quest should check for. Currently, it is either `KILL_MOB` or `LOOT_ITEM`.
 ### npc - The NPC that gives the quest
 ### target - The entity that the quest is tracking
