@@ -110,7 +110,7 @@ _Note: This section will be performed through VS Code using WSL._
 * Once complete, and if there are no errors, install node.js using the following command:
 > sudo apt-get install -y nodejs
 * Install unzip and zip
-> sudo apt-gert install -y zip unzip
+> sudo apt-get install -y zip unzip
 
 Ubuntu should now be fully setup for your use.
 
