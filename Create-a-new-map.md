@@ -6,7 +6,8 @@
 <img width="1148" alt="image" src="https://github.com/looperlands/looperlands/assets/128100383/62b83c0c-7a29-4b90-9695-aeea12ebfa1a">
 <img width="601" alt="image" src="https://github.com/looperlands/looperlands/assets/128100383/156f2744-aa7e-462f-a088-4f13e7437058">
 
-6. Push a PR with your changes. 
+6. Build your map: `./build_maps.sh <mapId>.tmx`
+7. Push a PR with your changes. 
 
 Your .tmx and .pngs can be customized to what you need.
  
