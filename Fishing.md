@@ -1,0 +1,137 @@
+# Players
+## Simple
+1. Fishing requires a fishing rod NFT that appears in the inventory in the Tools section. You cannot attack when you have a fishing rod equipped.
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/c6e7a077-e421-4c38-807e-dfd9910412f1)
+
+2. Not every water tile is configured as fishable. If a lake configuration is present, the cursor will become a bobber and the tile will be highlighted purple. Each lake also has a min. level requirement!
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/39231e08-af27-4445-9a1a-b5b764cf47b0)
+
+3. Your bobber will appear on the water once you click the tile. You can use WASD to cast!
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/dbd70614-ac42-42a8-a7b9-347cc28cfcae)
+
+4. From this point on you have to wait a random duration between 6 to 12 seconds. After that delay a fishing bar will appear with a random fish from the given lake.
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/6364cab9-7346-4b15-bb92-4a70dbd44f33)
+
+5. The fish moves up and down at a constant speed. Your objective is to stop it when its in the green area! To do that you can either:
+   * Click anywhere on the fishing bar
+   * Click on your bobber on the water
+   * Press WASD in the direction of your bobber
+6. The fish escapes if you miss the green area OR 7 seconds pass. If it does escape, you don't get any reward. If you do catch it your fishing rod will gain experience!
+
+## Detailed
+1. **Experience** required to level a fishing rod: every next level requires 2 times as much total exp as the last one.
+
+   |Level|TOTAL weapon exp|
+   | :----- |---------------:| 
+   | 1 | 0 |
+   | 2 | 1000|
+   | 3 | 2000|
+   | 4 | 4000|
+   | 5 | 8000|
+   | 6 | 16000|
+   |...| ... |
+
+2. **Fish rarities**:
+   There are 5 available fish rarities: common, uncommon, rare, epic, legendary. Not all have to be present in every lake. Each lake **MUST** have a **common** fish, and can have up to **one** of each rarity.
+
+   |Rarity|Chance|Exp multiplier|
+   | :----- |:-------:|--------:|
+   | Legendary | 0.2% | 50 | 
+   | Epic | 0.8% | 20 |
+   | Rare | 4% | 5 |
+   | Uncommon | 25% | 2 |
+   | Common |  70%+*| 1 |
+
+    \* If a rarity is not present in a lake, its % is added to a common fish. For example, if a lake does not have a rare fish, then the common one would have 74%.
+
+3. **Experience formula**
+
+    $EXP = 10 * rarityMultiplier * 1.25^{lakeLevel-1}$
+
+    To simply put it into words, each lake level gives 25% more experience than the last one (amplified by the fish rarity).
+
+4. **Fish speed**
+
+    Fish speed is constant and depends **ONLY** on the fish rarity. Fishing rod doesn't affect fish movement speed.
+
+5. **Green area size**
+
+    The green area is a difference between fishing rod level and a lake level. The total fishing bar size is 150 "units". When the fishing rod level is equal to lake level, the green bar will be size 5. For each fishing level advantage over the lake, the bar grows by 2 units up to the maximum value of 25 (when the player's fishing rod is 10 levels higher than the lake).
+
+    $GreenZone = MIN(5+(fishingLevel-lakeLevel), 25)$
+
+## FAQ
+**Does double EXP work on fishing?**
+
+**A:** Nope, currently there are no plans for it.
+
+**Does fishing give any in-game benefits or it's just for fun?**
+
+**A:** Currently it's just for fun but there are plans to add utility in the future, such as quests, consumable (edible) fish and many more.
+
+**Will the fishing rods have traits?**
+
+**A:** Possibly. The technology is pretty much there, we just want to come up with something fun that doesn't feel forced.
+
+# Creators
+**CURRENTLY NFT FISHING RODS CANNOT BE YET UPLOADED BUT IN A NEAR FUTURE THEY SHOULD BECOME AVAILABLE IN THE ADD LOOPER TOOL**  
+If you are familiar with creating weapons, then fishing rod is pretty much just that! It uses a regular weapon sprite (240px x 432px) with 9 rows: attack, walk, idle **x** right, up, down. The attack animation is a casting animation instead. All 3 sizes: 1/2/3 have to be uploaded.  For more informations check out the weapon making guides.
+
+![1](https://github.com/looperlands/looperlands/assets/37365074/178c18c6-54be-4c1d-bd72-84de29be7561)
+
+What's more interesting, is that the item-... sprites, that we don't generally use for weapons, are used as a bobber sprites for fishing rods. This is a simple 16 x 96 (6 frames) animation of the fishing bobber. It can go up and down, left and right, anything works; up to your imagination!  ; naturally, All 3 sizes have to be uploaded.
+
+![float-1](https://github.com/looperlands/looperlands/assets/37365074/f7fd0318-66a5-44d7-8f30-677f3d1a7647)
+
+
+# Map makers
+
+There are 3 stages to adding a lake (river, sea etc.) to your map.
+* Creating a lake in tiled
+* Configuring a lake in the code
+* Adding the fish sprites
+
+All these steps are described below:
+
+1. Adding a custom lake property to the tilesheet water tile properties, which will be your lake's ID. The tile can be placed into **any** layer, doesn't have to be an exclusively "water" one.
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/e83ef582-a7db-4bb4-b8f4-05707cf178b2)
+
+2. Defining the lake, fish and rarities in server/js/lakes.js. There can be only one fish of each rarity. Not all of them have to be defined, rarities can be skipped though a **common is a must**. Whatever you input here is the fish ID - don't worry about the name! Make it as unique as possible to not overlap with the other map creators! It can even be "venicarpredonebigone".
+The experience and % chance are standardized and depend on lake level and fish rarity. You do not need to worry about configuring/calculating them.
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/8dd8dc93-bd16-4c96-b94f-171e2cf0ff53)
+
+3. **OPTIONAL:** Give the fish some pretty name in shared/js/altnames.js. The names here **DON'T** have to be unique, you can have a red lobster as well!
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/74f9e0c7-9cf1-4dfc-b5f2-7e3fa6e37b20)
+
+4. Add the sprite images to the client/img folders, named exactly as in step 2. This is just a single image, the fish don't have animations.
+
+     1: 16px x 16px
+
+     2: 32px x 32px
+
+     3: 48px x 48px
+
+5. In the client/sprites add a simple .json named exactly as the fish in step 2, that containst id, width:16 and height: 16
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/b14eff4d-7305-4233-915b-1af306ab40b9)
+
+6. In the client/js/sprites.js add a line with your .json in it
+
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/4a551fbd-9f4d-47c7-94ff-e680e756312c)
+
+7. In client/js/game.js add fish id to the this.spriteNames array
+
+    ![obraz](https://github.com/looperlands/looperlands/assets/37365074/5d7bd587-6c52-421b-ac1d-87e124f892b5)
+
+    Also add it to the fish object in initFish function:
+
+    ![obraz](https://github.com/looperlands/looperlands/assets/37365074/10841ab2-60ae-4ada-9fa0-299cd7e63ef9)
+
+8. That's it! Make sure you do some testing before pushing the changes!
