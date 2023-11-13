@@ -54,8 +54,9 @@ As a map-maker you can customise the messages that are displayed when a door is 
 * **message** (*string*, *optional*) - *A general message that is shown when the door is locked and no specific message is set.*
 * **trigger_message** (*string*, *optional*) - *If trigger_message is set, that message will be displayed when a door was locked by a trigger.*
 * **nft_message** (*string*, *optional*) - *If nft_message is set, that message will be displayed when a door is locked by a missing NFT.*
-* **item_message** (*string*, *optional*) - *If item_message is iset, that message will appear when a door is locked by a missing Item.*
+* **item_message** (*string*, *optional*) - *If item_message is is set, that message will appear when a door is locked by a missing Item.*
 * **quest_message** (*string*, *optional*) - *If quest_message is set, that message will appear when a door is locked because a quest is not finished yet.*
+* **http_redirect** (*string*, *optional*) - *If http_redirect is set, the game will redirect to the set URL.*
 
 ## Triggers (Trigger areas)
 Triggers are area's that activate a trigger when one ore more players, enemies or npc's (characters) are standing in the area.
