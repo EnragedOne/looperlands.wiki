@@ -41,9 +41,9 @@
    |Rarity|Chance|Exp multiplier|
    | :----- |:-------:|--------:|
    | Legendary | 0.2% | 50 | 
-   | Epic | 0.8% | 20 |
+   | Epic | 1.5% | 20 |
    | Rare | 4% | 5 |
-   | Uncommon | 25% | 2 |
+   | Uncommon | 24.3% | 2 |
    | Common |  70%+*| 1 |
 
     \* If a rarity is not present in a lake, its % is added to a common fish. For example, if a lake does not have a rare fish, then the common one would have 74%.
