@@ -12,7 +12,7 @@ For those who want to dive in and add avatars themselves, start here. Note: This
 
 ## Setting Up a Local LooperLands Instance
 
-Setting up a local instance of LooperLands is essential for testing, adding custom avatars, and map making. Follow these steps in order to ensure a smooth setup:
+Setting up a local instance of LooperLands is essential for testing, adding custom avatars yourself, and map making. Follow these steps in order to ensure a smooth setup:
 
 1. [Prerequisites for Setup](https://github.com/balkshamster/looperlands/wiki/Prerequisites-for-Setup)
    Begin here to understand what you'll need before starting the setup process.
