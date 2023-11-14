@@ -1,35 +1,37 @@
-# Welcome to the LooperLands Wiki!
+# Welcome to the LooperLands wiki!
 
-Welcome to the central hub for all information related to LooperLands. Whether you're adding custom avatars, configuring a local instance for testing, or just need help troubleshooting, you'll find all the resources you need right here.
+***
 
-## Custom Avatars in LooperLands
+## Adding Custom Avatars to LooperLands:
 
-### [Requesting Custom Avatar Addition by the LooperLands Team](https://github.com/balkshamster/looperlands/wiki/Steps-to-Have-the-LooperLands-Team-Add-a-Spritesheet-for-an-NFT)
-If you prefer the LooperLands team to add an avatar for you, follow this guide.
+* [Requesting the LooperLands team to add an Avatar for you.](https://github.com/balkshamster/looperlands/wiki/Steps-to-Have-the-LooperLands-Team-Add-a-Spritesheet-for-an-NFT)
 
-### [Adding Custom Avatars Yourself](https://github.com/balkshamster/looperlands/wiki/Adding-a-LooperLands-Custom-Avatar)
-For those who want to dive in and add avatars themselves, start here. Note: This requires setting up a local test environment.
+_Note: Adding avatars yourself requires the setup of a local test environment. You can follow the steps below._
 
-## Setting Up a Local LooperLands Instance
+* [Adding a LooperLands Custom Avatar Yourself.](https://github.com/balkshamster/looperlands/wiki/Adding-a-LooperLands-Custom-Avatar)
 
-Setting up a local instance of LooperLands is essential for testing, adding custom avatars, and map making. Follow these steps in order to ensure a smooth setup:
+***
+
+## Configuring a Local Instance of LooperLands for Testing, Adding Custom Avatars, and Map Making:
+
+### Read the prerequisites first, then work your way down the list in numerical order.
 
 1. [Prerequisites for Setup](https://github.com/balkshamster/looperlands/wiki/Prerequisites-for-Setup)
-   Begin here to understand what you'll need before starting the setup process.
 
 2. [Windows Setup and Configuration](https://github.com/balkshamster/looperlands/wiki/Windows-Setup-and-Configuration)
-   Specific instructions for setting up LooperLands on a Windows system.
 
 3. [Cloning the GitHub Repo to Your Computer](https://github.com/balkshamster/looperlands/wiki/Cloning-the-GitHub-Repo-to-Your-Computer)
-   How to clone the LooperLands repository to your local machine.
 
 4. [Building a Local LooperLands Environment and Start a Session](https://github.com/balkshamster/looperlands/wiki/Building-a-Local-LooperLands-Environment-and-Start-a-Session)
-   Steps to build your local LooperLands environment and start a test session.
+
+***
 
 ### [Setup Troubleshooting & Help](https://github.com/balkshamster/looperlands/wiki/Setup-Troubleshooting-&-Help)
-Encountering issues? This section covers common problems and their solutions.
 
-## After Setup: Reconnecting to LooperLands
+***
 
-[Reconnecting to the LooperLands Local Test Environment](https://github.com/balkshamster/looperlands/wiki/Reconnecting-to-the-LooperLands-Local-Test-Environment)
-Once you've completed the setup, follow these steps to reconnect to your local LooperLands test environment.
+## Reconnecting to the LooperLands Local Test Environment:
+
+[How to Reconnect to LooperLands After Completing Setup](https://github.com/balkshamster/looperlands/wiki/Reconnecting-to-the-LooperLands-Local-Test-Environment)
+
+***
