@@ -2,8 +2,6 @@
 
 ### Please ensure that all Windows updates have been performed prior to starting to prevent any strange issues from occurring. 
 
-**Important Note:** These instructions were written using Windows Pro operating systems. Attempts to make Windows Home edition resulted in numerous errors due to missing requirements. It may be possible to install all of the requirements individually but not without further testing.
-
 **The steps must be completed in order presented, otherwise you may run into dependency issues resulting in various errors. You can stop and pick back up where you left off easily once you get through a section. You may need to re-open programs though.**
 
 * Windows Pro/Home Edition
