@@ -38,7 +38,7 @@ LOOPWORMS_LOOPERLANDS_BASE_URL=https://loopworms.io/DEV/LooperLands ./run-local.
 
 * In the new terminal window, type the following command replacing the "<api-key-here>" portion with the api key provided to you by the LooperLands team. Additionally, you must replace all information listed in brackets below. Local environment does not provide a connection/avatar selection screen so you must manually enter the information below with your walletID, the nftID, and mapID you wish to connect to upon loading into the game. Make sure to remove all brackets and include a space between each input. This command including your appended inputs should all be ONE line / command!
 
-> LOOPWORMS_API_KEY=<api-key-here> ./local-session.sh <walletID> <nftID> <mapID> <checkpointID> <xp>
+LOOPWORMS_API_KEY=<api-key-here> ./local-session.sh <walletID> <nftID> <mapID> <checkpointID> <xp>
 
 Example: 
 > LOOPWORMS_API_KEY=267example9 ./local-session.sh 0xC0123abc123abc123abc123abc123abc123abc12 0xd123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123 main 1 1000000
