@@ -6,7 +6,7 @@
 
 **The steps must be completed in order presented, otherwise you may run into dependency issues resulting in various errors. You can stop and pick back up where you left off easily once you get through a section. You may need to re-open programs though.**
 
-* Windows Pro Edition
+* Windows Pro/Home Edition
      * Windows 10 Version 2004 (Build 19041) and higher
      * OR Windows 11
 * GitHub
