@@ -7,7 +7,7 @@
 
 ## Initial Setup in VS Code
 1. Ensure your `looperlands` folder is set up in the left-hand explorer tab in VS Code.
-2. Download the `starter.tmx` template map file. Rename it to `yourmapname.tmx`.
+2. Download the `starter.tmx` template map file from "here". Rename it to `yourmapname.tmx`.
    - **Important:** We will refer to this as `starter.tmx`, but ensure to use your map name in all occurrences of “starter” throughout this guide.
 
 ## Preparing the Map
