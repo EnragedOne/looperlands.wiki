@@ -19,8 +19,6 @@
 1. Copy `tilesheet_starter.png` to the directory `client/img/x/`.
    - **Important:** Add 3 scales of your tilesheet (100%, 200%, 300%) in their respective folders.
 
-<img width="718" alt="guide1" src="https://github.com/looperlands/looperlands/assets/149661778/7808a133-5eab-4f6d-9676-386f28803308">
-
 ## Editing Map in Tiled
 1. Right-click any file in the `tools/maps/` folder and select “Reveal in File Explorer”.
 2. Double-click on `starter.tmx` to open it with Tiled.
@@ -30,7 +28,7 @@
    - In the edit tileset page, go to “Tileset->Tileset Properties”.
    - Update paths to your map’s `.png` files (e.g., `tilesheet_starter.png`). Save changes.
 
-<img width="809" alt="guide2" src="https://github.com/looperlands/looperlands/assets/149661778/0717bffa-847e-4c29-9417-d8ebd7a7c6d6">
+<img width="718" alt="guide1" src="https://github.com/looperlands/looperlands/assets/149661778/7808a133-5eab-4f6d-9676-386f28803308">
 
 ## Adding Tiles and Checkpoints
 1. Create a new tile layer and add basic tiles for testing.
@@ -41,11 +39,11 @@
    - Use the “Select Object” button or `S` shortcut to adjust the spawn point size.
    - In the properties window, fill in the “Name” & “Class” fields. Set Class to “start” and choose a name. Save your map.
 
-## Adding Map to VS Code
+<img width="809" alt="guide2" src="https://github.com/looperlands/looperlands/assets/149661778/0717bffa-847e-4c29-9417-d8ebd7a7c6d6">
+
+## Adding Map to config file
 1. Add your map name to the list of maps in `server/config.js`.
    - Ensure to add a comma after the last map in the list before adding yours.
-
-<img width="916" alt="guide3" src="https://github.com/looperlands/looperlands/assets/149661778/80926aec-becc-43cb-a38e-8d3f82ce0fde">
 
 ## Building and Testing Your Map
 1. Make sure you are in the `/looperlands` folder in your terminal and have Docker running.
@@ -62,3 +60,5 @@ LOOPWORMS_API_KEY=YOUR_API_KEY LOOPWORMS_LOOPERLANDS_BASE_URL=https://loopworms.
 LOOPWORMS_API_KEY= YOUR_API_KEY ./local-session.sh 0xC03abc123abc123abc123abc123abc123abc123abc 0xd326123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc1 starter 1 1000000
 
 - This command includes your wallet address, the NFT ID you want to connect with, the name of your map, a '1' to load checkpoint 1, and the amount of XP you want to load in with respectively.
+
+<img width="916" alt="guide3" src="https://github.com/looperlands/looperlands/assets/149661778/80926aec-becc-43cb-a38e-8d3f82ce0fde">
